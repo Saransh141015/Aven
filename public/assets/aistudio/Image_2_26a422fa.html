@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_tab" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&amp;family=Manrope:wght@400;500;600&amp;family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;1,6..72,300;1,6..72,400&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{width:100vw;margin:0;padding:0;}body{overscroll-behavior:none;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "surface-container-lowest": "#0d0e13", "on-tertiary-fixed-variant": "#2f3aa3", "tertiary-fixed-dim": "#bdc2ff", "secondary": "#ffb95f", "surface-variant": "#34343a", "primary": "#8ed5ff", "on-primary-fixed": "#001e2c", "on-surface-variant": "#bdc8d1", "on-secondary-fixed-variant": "#653e00", "background": "#121318", "on-primary-fixed-variant": "#004c69", "on-secondary-fixed": "#2a1700", "surface-tint": "#7bd0ff", "on-primary-container": "#004965", "on-secondary-container": "#5b3800", "inverse-primary": "#00668a", "on-primary": "#00354a", "secondary-container": "#ee9800", "error-container": "#93000a", "tertiary": "#c5c9ff", "primary-container": "#38bdf8", "primary-fixed-dim": "#7bd0ff", "surface-container-highest": "#34343a", "on-secondary": "#472a00", "surface-container": "#1e1f25", "surface-bright": "#38393f", "on-tertiary": "#131e8c", "on-background": "#e3e1e9", "outline": "#87929a", "surface": "#121318", "on-surface": "#e3e1e9", "surface-dim": "#121318", "secondary-fixed": "#ffddb8", "on-tertiary-container": "#2c37a0", "surface-container-high": "#292a2f", "secondary-fixed-dim": "#ffb95f", "inverse-surface": "#e3e1e9", "on-error": "#690005", "on-tertiary-fixed": "#000767", "outline-variant": "#3e484f", "surface-container-low": "#1a1b21", "primary-fixed": "#c4e7ff", "tertiary-container": "#a3abff", "error": "#ffb4ab", "tertiary-fixed": "#e0e0ff", "inverse-on-surface": "#2f3036", "on-error-container": "#ffdad6" }, "borderRadius": { "DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem" }, "spacing": { "space-xl": "2.5rem", "margin-sm": "1.25rem", "gutter": "1.5rem", "gutter-sm": "1rem", "space-xs": "0.25rem", "space-md": "1rem", "margin": "3rem", "space-lg": "1.5rem", "space-sm": "0.5rem" }, "fontFamily": { "telemetry-sm": ["JetBrains Mono"], "display-hero": ["Newsreader"], "headline-md": ["Newsreader"], "telemetry-lg": ["JetBrains Mono"], "display-hero-mobile": ["Newsreader"], "headline-sm": ["Manrope"], "headline-lg": ["Newsreader"], "body-md": ["Manrope"], "headline-lg-mobile": ["Newsreader"], "label-caps": ["JetBrains Mono"], "body-sm": ["Manrope"], "body-lg": ["Manrope"] }, "fontSize": { "telemetry-sm": ["11px", { "lineHeight": "16px", "letterSpacing": "0.06em", "fontWeight": "400" }], "display-hero": ["56px", { "lineHeight": "64px", "letterSpacing": "-0.03em", "fontWeight": "300" }], "headline-md": ["28px", { "lineHeight": "36px", "letterSpacing": "-0.01em", "fontWeight": "400" }], "telemetry-lg": ["14px", { "lineHeight": "20px", "letterSpacing": "0.04em", "fontWeight": "500" }], "display-hero-mobile": ["36px", { "lineHeight": "44px", "letterSpacing": "-0.02em", "fontWeight": "300" }], "headline-sm": ["20px", { "lineHeight": "28px", "letterSpacing": "-0.01em", "fontWeight": "600" }], "headline-lg": ["40px", { "lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "400" }], "body-md": ["14px", { "lineHeight": "22px", "letterSpacing": "0em", "fontWeight": "400" }], "headline-lg-mobile": ["28px", { "lineHeight": "36px", "letterSpacing": "-0.01em", "fontWeight": "400" }], "label-caps": ["10px", { "lineHeight": "14px", "letterSpacing": "0.12em", "fontWeight": "600" }], "body-sm": ["12px", { "lineHeight": "18px", "letterSpacing": "0.01em", "fontWeight": "400" }], "body-lg": ["16px", { "lineHeight": "26px", "letterSpacing": "0em", "fontWeight": "400" }] } } } };</script><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head><body class="bg-surface text-on-surface font-body-md text-body-md flex flex-col min-h-screen antialiased selection:bg-primary/20 selection:text-primary"><header class="fixed top-0 inset-x-0 z-50 bg-surface/80 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.25)] pt-safe"><div class="h-16 px-gutter-sm flex items-center justify-between"><div class="flex items-center gap-space-sm"><img alt="J.A.R.V.I.S. Arc Reactor Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD1Agc1i2ShNTY691bsFx0OewFJUSUi3BwPJ6weZza2cQe9v0NxsDMZazgGukdk8htrsgSrRxlt7Om-x1vmQKmHacjnAgFWBVdXryRjJZHZ46mYCqiUel7FjNVGECnvcwKuY01Oa8HSr0d-znxWPOfc--T4j8nJiviTy287Nb1uRbsepMyCqQ2UxnDQrtML6z73-w4CN9Phovpz3UMNyimxQJ4qyHkiLEBED-dCBqjx8NbWSVX5PnHh"/><div class="flex flex-col"><div class="flex items-center gap-space-xs"><span class="font-headline-sm text-headline-sm tracking-tight text-on-surface">J.A.R.V.I.S.</span><span class="text-outline-variant font-telemetry-sm text-telemetry-sm">/</span><span class="font-headline-sm text-headline-sm tracking-tight text-primary">Command</span></div><div class="flex items-center gap-1.5"><span class="relative flex h-1.5 w-1.5"><span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-primary opacity-75"></span><span class="relative inline-flex rounded-full h-1.5 w-1.5 bg-primary"></span></span><span class="font-label-caps text-label-caps text-primary tracking-widest">PROTOCOLS ACTIVE // 99.8%</span></div></div></div><div class="flex items-center gap-space-sm"><button aria-label="Telemetry Stream" class="w-11 h-11 flex items-center justify-center rounded-xl bg-surface-container-high/60 text-on-surface-variant hover:text-primary transition-colors"><span class="material-symbols-outlined text-[20px]">sensors</span></button><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="flex flex-col relative w-full pt-16 pb-24 bg-surface min-h-screen"><div class="flex flex-col w-full px-gutter-sm space-y-space-md pb-12">
+<!-- System Architecture & Runtime Bar -->
+<div class="flex flex-col bg-surface-container-low rounded-xl p-space-md shadow-md">
+<div class="flex items-center justify-between pb-space-xs">
+<div class="flex items-center gap-space-xs">
+<span class="font-label-caps text-label-caps text-primary tracking-widest uppercase">REPOSITORIES &amp; LOGIC // ARCH-V</span>
+</div>
+<div class="flex items-center gap-1.5 bg-surface-container-highest/80 px-2.5 py-1 rounded-full">
+<span class="relative flex h-1.5 w-1.5">
+<span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-primary opacity-75"></span>
+<span class="relative inline-flex rounded-full h-1.5 w-1.5 bg-primary"></span>
+</span>
+<span class="font-telemetry-sm text-telemetry-sm text-primary">SYNTAX ENGINE READY</span>
+</div>
+</div>
+<!-- Active Runtimes Matrix -->
+<div class="grid grid-cols-4 gap-1.5 pt-space-xs">
+<div class="flex flex-col p-2 bg-surface-container rounded-lg">
+<span class="font-label-caps text-[9px] text-on-surface-variant uppercase tracking-wider">CORE</span>
+<div class="flex items-center gap-1 mt-0.5">
+<span class="font-telemetry-sm text-telemetry-sm text-on-surface font-semibold">Rust 1.78</span>
+</div>
+<span class="font-telemetry-sm text-[10px] text-primary">LLVM OPT-3</span>
+</div>
+<div class="flex flex-col p-2 bg-surface-container rounded-lg">
+<span class="font-label-caps text-[9px] text-on-surface-variant uppercase tracking-wider">ACCEL</span>
+<div class="flex items-center gap-1 mt-0.5">
+<span class="font-telemetry-sm text-telemetry-sm text-on-surface font-semibold">CUDA 12.4</span>
+</div>
+<span class="font-telemetry-sm text-[10px] text-secondary">SM_90 H100</span>
+</div>
+<div class="flex flex-col p-2 bg-surface-container rounded-lg">
+<span class="font-label-caps text-[9px] text-on-surface-variant uppercase tracking-wider">TARGET</span>
+<div class="flex items-center gap-1 mt-0.5">
+<span class="font-telemetry-sm text-telemetry-sm text-on-surface font-semibold">WASM32</span>
+</div>
+<span class="font-telemetry-sm text-[10px] text-on-surface-variant">SIMD-128</span>
+</div>
+<div class="flex flex-col p-2 bg-surface-container rounded-lg">
+<span class="font-label-caps text-[9px] text-on-surface-variant uppercase tracking-wider">TENSOR</span>
+<div class="flex items-center gap-1 mt-0.5">
+<span class="font-telemetry-sm text-telemetry-sm text-on-surface font-semibold">PyTorch</span>
+</div>
+<span class="font-telemetry-sm text-[10px] text-primary">v2.3 C-API</span>
+</div>
+</div>
+</div>
+<!-- Interactive J.A.R.V.I.S. Prompt Module -->
+<div class="flex flex-col bg-surface-container-high/90 backdrop-blur-xl rounded-xl p-space-md shadow-lg space-y-space-sm">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[20px]" style="font-variation-settings: 'FILL' 1;">neurology</span>
+<span class="font-headline-sm text-headline-sm text-on-surface">Ask J.A.R.V.I.S.</span>
+<span class="font-telemetry-sm text-telemetry-sm text-outline">/ Logic &amp; Kernels</span>
+</div>
+<span class="font-label-caps text-label-caps text-secondary uppercase bg-secondary/10 px-2 py-0.5 rounded-full">v4.8 Synth</span>
+</div>
+<!-- Voice Wave & Input Field -->
+<div class="flex items-center gap-space-xs bg-surface-container-lowest rounded-full p-1.5 pl-3 shadow-inner">
+<!-- Reactive Acoustic Canvas Wave -->
+<button aria-label="Toggle Acoustic Sampling" class="flex items-center justify-center h-8 w-8 rounded-full bg-surface-container hover:bg-surface-bright transition-colors relative" id="voice-trigger-btn">
+<span class="material-symbols-outlined text-primary text-[18px]">mic</span>
+<span class="absolute -top-0.5 -right-0.5 flex h-2 w-2">
+<span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-secondary opacity-75"></span>
+<span class="relative inline-flex rounded-full h-2 w-2 bg-secondary"></span>
+</span>
+</button>
+<!-- Mini Live Audio Visualizer Bar -->
+<div aria-hidden="true" class="flex items-center gap-0.5 px-1 h-5">
+<span class="w-0.5 h-3 bg-primary rounded-full animate-pulse"></span>
+<span class="w-0.5 h-4 bg-primary/80 rounded-full animate-pulse" style="animation-delay: 150ms"></span>
+<span class="w-0.5 h-2 bg-primary/60 rounded-full animate-pulse" style="animation-delay: 300ms"></span>
+<span class="w-0.5 h-5 bg-secondary rounded-full animate-pulse" style="animation-delay: 75ms"></span>
+<span class="w-0.5 h-3 bg-primary/70 rounded-full animate-pulse" style="animation-delay: 220ms"></span>
+</div>
+<input class="bg-transparent text-on-surface placeholder:text-outline-variant font-body-md text-body-md focus:outline-none flex-1 min-w-0 px-2" id="prompt-input" placeholder="Refactor, debug, or synthesize kernel logic..." type="text" value="Vectorize Monte Carlo path integration with AVX-512 intrinsics"/>
+<button class="flex items-center gap-1 bg-primary text-on-primary px-3.5 py-1.5 rounded-full font-telemetry-lg text-telemetry-lg font-medium shadow-md hover:opacity-90 active:scale-95 transition-all" id="synth-btn">
+<span>Synth</span>
+<span class="material-symbols-outlined text-[16px]">bolt</span>
+</button>
+</div>
+<!-- Preset Action Pills -->
+<div class="flex items-center gap-1.5 overflow-x-auto no-scrollbar py-0.5">
+<button class="prompt-pill flex-shrink-0 px-3 py-1 bg-surface-container hover:bg-surface-bright rounded-full text-on-surface-variant font-telemetry-sm text-telemetry-sm transition-colors active:scale-95" data-query="Refactor inner loop using AVX-512 SIMD vectorization">
+        Refactor to SIMD
+      </button>
+<button class="prompt-pill flex-shrink-0 px-3 py-1 bg-surface-container hover:bg-surface-bright rounded-full text-on-surface-variant font-telemetry-sm text-telemetry-sm transition-colors active:scale-95" data-query="Identify race conditions and heap leaks in actor dispatch">
+        Debug Memory Leak
+      </button>
+<button class="prompt-pill flex-shrink-0 px-3 py-1 bg-surface-container hover:bg-surface-bright rounded-full text-on-surface-variant font-telemetry-sm text-telemetry-sm transition-colors active:scale-95" data-query="Generate custom Triton / CUDA kernel for matrix warp tile">
+        Generate CUDA Kernel
+      </button>
+<button class="prompt-pill flex-shrink-0 px-3 py-1 bg-surface-container hover:bg-surface-bright rounded-full text-on-surface-variant font-telemetry-sm text-telemetry-sm transition-colors active:scale-95" data-query="Perform memory layout and buffer overrun security audit">
+        Security Audit
+      </button>
+</div>
+</div>
+<!-- J.A.R.V.I.S. Synthesis & Thought Stream (Editorial Voice) -->
+<div class="flex flex-col bg-surface-container-low rounded-xl p-space-md shadow-md space-y-space-sm">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<div class="w-2 h-2 rounded-full bg-primary animate-ping"></div>
+<span class="font-headline-sm text-headline-sm text-on-surface">Architectural Rationale</span>
+</div>
+<div class="flex items-center gap-2 font-telemetry-sm text-telemetry-sm text-on-surface-variant">
+<span>LATENCY: <strong class="text-primary font-normal">41ms</strong></span>
+<span>TOKENS: <strong class="text-secondary font-normal">820/s</strong></span>
+</div>
+</div>
+<!-- Editorial Synthesis Text -->
+<p class="font-headline-md text-headline-md text-on-surface italic leading-relaxed">
+      “I have unrolled the probability distribution loops and introduced wide fused multiply-add registers. Vector occupancy across execution warps is now maximized at 94.2%.”
+    </p>
+<!-- Micro Pipeline Stages -->
+<div class="grid grid-cols-3 gap-2 pt-1">
+<div class="flex flex-col bg-surface-container p-2 rounded-lg">
+<span class="font-label-caps text-label-caps text-outline uppercase">Pass 1: AST Unification</span>
+<span class="font-telemetry-sm text-telemetry-sm text-primary font-semibold mt-1">Verified Invariant</span>
+</div>
+<div class="flex flex-col bg-surface-container p-2 rounded-lg">
+<span class="font-label-caps text-label-caps text-outline uppercase">Pass 2: SIMD Folding</span>
+<span class="font-telemetry-sm text-telemetry-sm text-secondary font-semibold mt-1">8x f64 Concurrency</span>
+</div>
+<div class="flex flex-col bg-surface-container p-2 rounded-lg">
+<span class="font-label-caps text-label-caps text-outline uppercase">Pass 3: Bounds Stripping</span>
+<span class="font-telemetry-sm text-telemetry-sm text-primary font-semibold mt-1">Zero-Branch Safe</span>
+</div>
+</div>
+</div>
+<!-- Code Generator & Inspector Section -->
+<div class="flex flex-col bg-surface-container-lowest rounded-xl overflow-hidden shadow-xl">
+<!-- Code Header & File Meta -->
+<div class="flex items-center justify-between px-space-md py-2.5 bg-surface-container-low">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[18px]">data_object</span>
+<span class="font-telemetry-sm text-telemetry-sm text-on-surface font-semibold">simd_monte_carlo.rs</span>
+<span class="bg-primary/10 text-primary px-2 py-0.5 rounded-full font-label-caps text-[9px] uppercase tracking-wider">AVX-512</span>
+</div>
+<div class="flex items-center gap-1.5 font-telemetry-sm text-telemetry-sm text-outline-variant">
+<span>L: 42</span>
+<span>•</span>
+<span>UTF-8</span>
+</div>
+</div>
+<!-- Code Block with Syntax Highlights -->
+<div class="p-space-md overflow-x-auto no-scrollbar font-telemetry-sm text-[12px] leading-5 text-on-surface space-y-0.5">
+<div class="text-outline-variant">// J.A.R.V.I.S. Synthesis: SIMD 512-bit Stochastic Evaluation</div>
+<div class="text-outline-variant">// Target: Core-i9 / Xeon Platinum / AMD EPYC Genoa</div>
+<div>
+<span class="text-primary font-medium">use</span> <span class="text-on-surface">std::arch::x86_64::*;</span>
+</div>
+<div class="pt-1">
+<span class="text-secondary font-semibold">#[inline(always)]</span>
+</div>
+<div>
+<span class="text-primary font-medium">pub unsafe fn</span> <span class="text-tertiary-fixed-dim font-medium">evaluate_monte_carlo_step</span>(
+      </div>
+<div class="pl-4">
+        state: <span class="text-primary">&amp;mut</span> <span class="text-secondary">WarpSimdState</span>,
+      </div>
+<div class="pl-4">
+        drift_rate: <span class="text-secondary">f64</span>,
+      </div>
+<div>) -&gt; <span class="text-secondary">__m512d</span> {</div>
+<div class="pl-4">
+<span class="text-primary">let</span> v_drift = <span class="text-tertiary-fixed-dim">_mm512_set1_pd</span>(drift_rate);
+      </div>
+<div class="pl-4">
+<span class="text-primary">let</span> v_sigma = <span class="text-tertiary-fixed-dim">_mm512_load_pd</span>(state.dispersion_ptr);
+      </div>
+<div class="pl-4 text-outline-variant">
+        // Fused Multiply-Add: (v_sigma * gaussian_flux) + v_drift
+      </div>
+<div class="pl-4">
+<span class="text-primary">let</span> v_flux = <span class="text-tertiary-fixed-dim">_mm512_fmadd_pd</span>(v_sigma, state.flux_cache, v_drift);
+      </div>
+<div class="pl-4">
+<span class="text-tertiary-fixed-dim">_mm512_store_pd</span>(state.accum_ptr, v_flux);
+      </div>
+<div class="pl-4">
+        v_flux
+      </div>
+<div>}</div>
+</div>
+<!-- Benchmark & Telemetry Badge Banner -->
+<div class="flex flex-wrap items-center justify-between gap-2 px-space-md py-2.5 bg-surface-container-high/60">
+<div class="flex items-center gap-3">
+<div class="flex items-center gap-1 font-telemetry-sm text-telemetry-sm text-on-surface">
+<span class="text-outline">EXEC:</span>
+<span class="text-primary font-semibold">0.14ms</span>
+</div>
+<div class="flex items-center gap-1 font-telemetry-sm text-telemetry-sm text-on-surface">
+<span class="text-outline">MEM:</span>
+<span class="text-on-surface font-semibold">2.1 MB</span>
+</div>
+<div class="flex items-center gap-1 font-telemetry-sm text-telemetry-sm text-secondary">
+<span class="material-symbols-outlined text-[14px]">speed</span>
+<span class="font-label-caps text-[9px] uppercase tracking-wider">OPT-LTO</span>
+</div>
+</div>
+<span class="font-label-caps text-label-caps text-primary bg-primary/10 px-2 py-0.5 rounded">99.98% SPEEDUP</span>
+</div>
+<!-- Action Toolbar -->
+<div class="grid grid-cols-2 gap-2 p-space-sm bg-surface-container-low">
+<div class="flex items-center gap-2">
+<button class="flex-1 flex items-center justify-center gap-1.5 py-2 px-3 bg-surface-container rounded-lg text-on-surface hover:bg-surface-bright active:scale-95 transition-all font-telemetry-sm text-telemetry-sm" id="copy-btn">
+<span class="material-symbols-outlined text-[16px]">content_copy</span>
+<span id="copy-text">Copy Code</span>
+</button>
+<button class="flex-1 flex items-center justify-center gap-1.5 py-2 px-3 bg-surface-container rounded-lg text-on-surface hover:bg-surface-bright active:scale-95 transition-all font-telemetry-sm text-telemetry-sm" id="diff-btn">
+<span class="material-symbols-outlined text-[16px]">difference</span>
+<span>Diff (8)</span>
+</button>
+</div>
+<div class="flex items-center gap-2">
+<button class="flex-1 flex items-center justify-center gap-1.5 py-2 px-3 bg-surface-container rounded-lg text-secondary hover:bg-surface-bright active:scale-95 transition-all font-telemetry-sm text-telemetry-sm" id="benchmark-btn">
+<span class="material-symbols-outlined text-[16px]">timer</span>
+<span>Benchmark</span>
+</button>
+<button class="flex-1 flex items-center justify-center gap-1.5 py-2 px-3 bg-primary text-on-primary rounded-lg hover:opacity-90 active:scale-95 transition-all font-telemetry-sm text-telemetry-sm font-semibold shadow" id="inject-btn">
+<span class="material-symbols-outlined text-[16px]">published_with_changes</span>
+<span>Inject</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Dynamic Benchmark Visual Metric Card -->
+<div class="flex flex-col bg-surface-container-low rounded-xl p-space-md shadow-md space-y-space-sm">
+<div class="flex items-center justify-between">
+<span class="font-headline-sm text-headline-sm text-on-surface">Instruction Vectorization Ratio</span>
+<span class="font-telemetry-sm text-telemetry-sm text-primary font-semibold">512-bit Wide</span>
+</div>
+<!-- Micro SVG Bar Visualization -->
+<div class="w-full bg-surface-container rounded-full h-2.5 overflow-hidden flex">
+<div class="bg-primary h-full rounded-l-full" style="width: 78%;" title="AVX-512 Vectorized"></div>
+<div class="bg-secondary h-full" style="width: 16%;" title="Scalar Memory Ops"></div>
+<div class="bg-outline-variant h-full rounded-r-full" style="width: 6%;" title="Branch Dispatches"></div>
+</div>
+<div class="flex items-center justify-between font-telemetry-sm text-telemetry-sm text-on-surface-variant">
+<div class="flex items-center gap-1.5">
+<span class="w-2 h-2 rounded-full bg-primary inline-block"></span>
+<span>Vector 78%</span>
+</div>
+<div class="flex items-center gap-1.5">
+<span class="w-2 h-2 rounded-full bg-secondary inline-block"></span>
+<span>Scalar 16%</span>
+</div>
+<div class="flex items-center gap-1.5">
+<span class="w-2 h-2 rounded-full bg-outline-variant inline-block"></span>
+<span>Control 6%</span>
+</div>
+</div>
+</div>
+<!-- Recent Modules & Ingestion Blade -->
+<div class="flex flex-col bg-surface-container-low rounded-xl p-space-md shadow-md space-y-space-sm">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[20px]">folder_code</span>
+<span class="font-headline-sm text-headline-sm text-on-surface">Active Modules</span>
+</div>
+<button class="font-telemetry-sm text-telemetry-sm text-primary hover:underline">Scan Tree</button>
+</div>
+<!-- Module List Items -->
+<div class="space-y-2">
+<!-- Item 1 -->
+<div class="flex items-center justify-between p-space-sm bg-surface-container rounded-lg">
+<div class="flex items-center gap-2.5 min-w-0">
+<div class="w-7 h-7 rounded-md bg-primary/10 flex items-center justify-center flex-shrink-0">
+<span class="font-label-caps text-[9px] text-primary font-bold">RS</span>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-telemetry-sm text-telemetry-sm text-on-surface font-semibold truncate">telemetry_router.rs</span>
+<div class="flex items-center gap-2 font-telemetry-sm text-[10px]">
+<span class="text-primary">+142</span>
+<span class="text-error">-18</span>
+<span class="text-outline">• Cyclomatic: 4.1</span>
+</div>
+</div>
+</div>
+<button class="review-module-btn px-2.5 py-1 rounded bg-surface-container-high hover:bg-surface-bright text-primary font-telemetry-sm text-telemetry-sm active:scale-95 transition-all flex items-center gap-1 flex-shrink-0" data-file="telemetry_router.rs">
+<span class="material-symbols-outlined text-[14px]">auto_fix_high</span>
+<span>Review</span>
+</button>
+</div>
+<!-- Item 2 -->
+<div class="flex items-center justify-between p-space-sm bg-surface-container rounded-lg">
+<div class="flex items-center gap-2.5 min-w-0">
+<div class="w-7 h-7 rounded-md bg-secondary/10 flex items-center justify-center flex-shrink-0">
+<span class="font-label-caps text-[9px] text-secondary font-bold">CU</span>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-telemetry-sm text-telemetry-sm text-on-surface font-semibold truncate">quantum_opt.cu</span>
+<div class="flex items-center gap-2 font-telemetry-sm text-[10px]">
+<span class="text-primary">+89</span>
+<span class="text-error">-4</span>
+<span class="text-outline">• Shared Mem: 48KB</span>
+</div>
+</div>
+</div>
+<button class="review-module-btn px-2.5 py-1 rounded bg-surface-container-high hover:bg-surface-bright text-primary font-telemetry-sm text-telemetry-sm active:scale-95 transition-all flex items-center gap-1 flex-shrink-0" data-file="quantum_opt.cu">
+<span class="material-symbols-outlined text-[14px]">auto_fix_high</span>
+<span>Review</span>
+</button>
+</div>
+<!-- Item 3 -->
+<div class="flex items-center justify-between p-space-sm bg-surface-container rounded-lg">
+<div class="flex items-center gap-2.5 min-w-0">
+<div class="w-7 h-7 rounded-md bg-tertiary-container/20 flex items-center justify-center flex-shrink-0">
+<span class="font-label-caps text-[9px] text-tertiary font-bold">PY</span>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-telemetry-sm text-telemetry-sm text-on-surface font-semibold truncate">atmospheric_model.py</span>
+<div class="flex items-center gap-2 font-telemetry-sm text-[10px]">
+<span class="text-primary">+310</span>
+<span class="text-error">-92</span>
+<span class="text-outline">• Torch JIT Trace</span>
+</div>
+</div>
+</div>
+<button class="review-module-btn px-2.5 py-1 rounded bg-surface-container-high hover:bg-surface-bright text-primary font-telemetry-sm text-telemetry-sm active:scale-95 transition-all flex items-center gap-1 flex-shrink-0" data-file="atmospheric_model.py">
+<span class="material-symbols-outlined text-[14px]">auto_fix_high</span>
+<span>Review</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Notification Toast Modal (Hidden by default, triggered via JS micro-interaction) -->
+<div class="opacity-0 transition-opacity duration-300 pointer-events-none flex items-center justify-center fixed bottom-20 inset-x-4 z-50" id="status-toast">
+<div class="flex items-center gap-2 bg-surface-container-highest text-on-surface px-4 py-2 rounded-full shadow-2xl font-telemetry-sm text-telemetry-sm">
+<span class="material-symbols-outlined text-primary text-[18px]">verified</span>
+<span id="toast-message">Instruction sequence injected to hot pipeline.</span>
+</div>
+</div>
+</div>
+<script>
+  (function initJarvisCodeEngine() {
+    const input = document.getElementById('prompt-input');
+    const toast = document.getElementById('status-toast');
+    const toastMsg = document.getElementById('toast-message');
+
+    function triggerToast(text) {
+      if (!toast || !toastMsg) return;
+      toastMsg.innerText = text;
+      toast.classList.remove('opacity-0', 'pointer-events-none');
+      setTimeout(() => {
+        toast.classList.add('opacity-0', 'pointer-events-none');
+      }, 2200);
+    }
+
+    // Quick Prompt Pills
+    document.querySelectorAll('.prompt-pill').forEach(pill => {
+      pill.addEventListener('click', () => {
+        const query = pill.getAttribute('data-query');
+        if (input && query) {
+          input.value = query;
+          input.focus();
+        }
+      });
+    });
+
+    // Module Review Buttons
+    document.querySelectorAll('.review-module-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const file = btn.getAttribute('data-file');
+        triggerToast(`Reviewing ${file} telemetry and AST tree...`);
+      });
+    });
+
+    // Code Action Toolbar Interactions
+    const copyBtn = document.getElementById('copy-btn');
+    const copyText = document.getElementById('copy-text');
+    if (copyBtn && copyText) {
+      copyBtn.addEventListener('click', () => {
+        copyText.innerText = 'Copied!';
+        setTimeout(() => { copyText.innerText = 'Copy Code'; }, 1800);
+      });
+    }
+
+    const injectBtn = document.getElementById('inject-btn');
+    if (injectBtn) {
+      injectBtn.addEventListener('click', () => {
+        triggerToast('Kernel dispatched to Arch-V compiler bus (0.14ms).');
+      });
+    }
+
+    const benchmarkBtn = document.getElementById('benchmark-btn');
+    if (benchmarkBtn) {
+      benchmarkBtn.addEventListener('click', () => {
+        triggerToast('Running 10,000,000 synthetic warp passes...');
+      });
+    }
+
+    const diffBtn = document.getElementById('diff-btn');
+    if (diffBtn) {
+      diffBtn.addEventListener('click', () => {
+        triggerToast('8 memory strides vectorized vs scalar base.');
+      });
+    }
+
+    const synthBtn = document.getElementById('synth-btn');
+    if (synthBtn) {
+      synthBtn.addEventListener('click', () => {
+        triggerToast('Synthesizing low-level LLVM AST representation...');
+      });
+    }
+
+    const voiceBtn = document.getElementById('voice-trigger-btn');
+    if (voiceBtn) {
+      voiceBtn.addEventListener('click', () => {
+        triggerToast('Acoustic synthesis channel opened. Listening...');
+      });
+    }
+  })();
+</script></main><nav class="fixed bottom-0 inset-x-0 z-50 pb-safe bg-surface/85 backdrop-blur-xl shadow-[0_-2px_12px_rgba(0,0,0,0.3)]" data-active-classes="text-primary font-semibold"><div class="flex justify-around items-center h-16 px-1"><a class="flex flex-col items-center justify-center gap-1 min-w-[48px] min-h-[44px] text-on-surface-variant transition-colors hover:text-on-surface" data-path="command" href="#"><span class="material-symbols-outlined text-[22px]">terminal</span><span class="font-label-caps text-[9px] uppercase tracking-wider">Command</span></a><a class="flex flex-col items-center justify-center gap-1 min-w-[48px] min-h-[44px] text-on-surface-variant transition-colors hover:text-on-surface" data-path="research" href="#"><span class="material-symbols-outlined text-[22px]">manage_search</span><span class="font-label-caps text-[9px] uppercase tracking-wider">Research</span></a><a class="flex flex-col items-center justify-center gap-1 min-w-[48px] min-h-[44px] text-on-surface-variant transition-colors hover:text-on-surface" data-path="code" href="#"><span class="material-symbols-outlined text-[22px]">code</span><span class="font-label-caps text-[9px] uppercase tracking-wider">Code</span></a><a class="flex flex-col items-center justify-center gap-1 min-w-[48px] min-h-[44px] text-on-surface-variant transition-colors hover:text-on-surface" data-path="atmosphere" href="#"><span class="material-symbols-outlined text-[22px]">airwave</span><span class="font-label-caps text-[9px] uppercase tracking-wider">Atmosphere</span></a><a class="flex flex-col items-center justify-center gap-1 min-w-[48px] min-h-[44px] text-on-surface-variant transition-colors hover:text-on-surface" data-path="voyage" href="#"><span class="material-symbols-outlined text-[22px]">explore</span><span class="font-label-caps text-[9px] uppercase tracking-wider">Voyage</span></a></div></nav></body></html>

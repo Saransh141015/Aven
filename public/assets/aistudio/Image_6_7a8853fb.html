@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_tab" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&amp;family=Manrope:wght@400;500;600&amp;family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;1,6..72,300;1,6..72,400&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{width:100vw;margin:0;padding:0;}body{overscroll-behavior:none;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "surface-container-lowest": "#0d0e13", "on-tertiary-fixed-variant": "#2f3aa3", "tertiary-fixed-dim": "#bdc2ff", "secondary": "#ffb95f", "surface-variant": "#34343a", "primary": "#8ed5ff", "on-primary-fixed": "#001e2c", "on-surface-variant": "#bdc8d1", "on-secondary-fixed-variant": "#653e00", "background": "#121318", "on-primary-fixed-variant": "#004c69", "on-secondary-fixed": "#2a1700", "surface-tint": "#7bd0ff", "on-primary-container": "#004965", "on-secondary-container": "#5b3800", "inverse-primary": "#00668a", "on-primary": "#00354a", "secondary-container": "#ee9800", "error-container": "#93000a", "tertiary": "#c5c9ff", "primary-container": "#38bdf8", "primary-fixed-dim": "#7bd0ff", "surface-container-highest": "#34343a", "on-secondary": "#472a00", "surface-container": "#1e1f25", "surface-bright": "#38393f", "on-tertiary": "#131e8c", "on-background": "#e3e1e9", "outline": "#87929a", "surface": "#121318", "on-surface": "#e3e1e9", "surface-dim": "#121318", "secondary-fixed": "#ffddb8", "on-tertiary-container": "#2c37a0", "surface-container-high": "#292a2f", "secondary-fixed-dim": "#ffb95f", "inverse-surface": "#e3e1e9", "on-error": "#690005", "on-tertiary-fixed": "#000767", "outline-variant": "#3e484f", "surface-container-low": "#1a1b21", "primary-fixed": "#c4e7ff", "tertiary-container": "#a3abff", "error": "#ffb4ab", "tertiary-fixed": "#e0e0ff", "inverse-on-surface": "#2f3036", "on-error-container": "#ffdad6" }, "borderRadius": { "DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem" }, "spacing": { "space-xl": "2.5rem", "margin-sm": "1.25rem", "gutter": "1.5rem", "gutter-sm": "1rem", "space-xs": "0.25rem", "space-md": "1rem", "margin": "3rem", "space-lg": "1.5rem", "space-sm": "0.5rem" }, "fontFamily": { "telemetry-sm": ["JetBrains Mono"], "display-hero": ["Newsreader"], "headline-md": ["Newsreader"], "telemetry-lg": ["JetBrains Mono"], "display-hero-mobile": ["Newsreader"], "headline-sm": ["Manrope"], "headline-lg": ["Newsreader"], "body-md": ["Manrope"], "headline-lg-mobile": ["Newsreader"], "label-caps": ["JetBrains Mono"], "body-sm": ["Manrope"], "body-lg": ["Manrope"] }, "fontSize": { "telemetry-sm": ["11px", { "lineHeight": "16px", "letterSpacing": "0.06em", "fontWeight": "400" }], "display-hero": ["56px", { "lineHeight": "64px", "letterSpacing": "-0.03em", "fontWeight": "300" }], "headline-md": ["28px", { "lineHeight": "36px", "letterSpacing": "-0.01em", "fontWeight": "400" }], "telemetry-lg": ["14px", { "lineHeight": "20px", "letterSpacing": "0.04em", "fontWeight": "500" }], "display-hero-mobile": ["36px", { "lineHeight": "44px", "letterSpacing": "-0.02em", "fontWeight": "300" }], "headline-sm": ["20px", { "lineHeight": "28px", "letterSpacing": "-0.01em", "fontWeight": "600" }], "headline-lg": ["40px", { "lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "400" }], "body-md": ["14px", { "lineHeight": "22px", "letterSpacing": "0em", "fontWeight": "400" }], "headline-lg-mobile": ["28px", { "lineHeight": "36px", "letterSpacing": "-0.01em", "fontWeight": "400" }], "label-caps": ["10px", { "lineHeight": "14px", "letterSpacing": "0.12em", "fontWeight": "600" }], "body-sm": ["12px", { "lineHeight": "18px", "letterSpacing": "0.01em", "fontWeight": "400" }], "body-lg": ["16px", { "lineHeight": "26px", "letterSpacing": "0em", "fontWeight": "400" }] } } } };</script><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head><body class="bg-surface text-on-surface font-body-md text-body-md flex flex-col min-h-screen antialiased selection:bg-primary/20 selection:text-primary"><header class="fixed top-0 inset-x-0 z-50 bg-surface/80 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.25)] pt-safe"><div class="h-16 px-gutter-sm flex items-center justify-between"><div class="flex items-center gap-space-sm"><img alt="J.A.R.V.I.S. Arc Reactor Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD1Agc1i2ShNTY691bsFx0OewFJUSUi3BwPJ6weZza2cQe9v0NxsDMZazgGukdk8htrsgSrRxlt7Om-x1vmQKmHacjnAgFWBVdXryRjJZHZ46mYCqiUel7FjNVGECnvcwKuY01Oa8HSr0d-znxWPOfc--T4j8nJiviTy287Nb1uRbsepMyCqQ2UxnDQrtML6z73-w4CN9Phovpz3UMNyimxQJ4qyHkiLEBED-dCBqjx8NbWSVX5PnHh"/><div class="flex flex-col"><div class="flex items-center gap-space-xs"><span class="font-headline-sm text-headline-sm tracking-tight text-on-surface">J.A.R.V.I.S.</span><span class="text-outline-variant font-telemetry-sm text-telemetry-sm">/</span><span class="font-headline-sm text-headline-sm tracking-tight text-primary">Command</span></div><div class="flex items-center gap-1.5"><span class="relative flex h-1.5 w-1.5"><span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-primary opacity-75"></span><span class="relative inline-flex rounded-full h-1.5 w-1.5 bg-primary"></span></span><span class="font-label-caps text-label-caps text-primary tracking-widest">PROTOCOLS ACTIVE // 99.8%</span></div></div></div><div class="flex items-center gap-space-sm"><button aria-label="Telemetry Stream" class="w-11 h-11 flex items-center justify-center rounded-xl bg-surface-container-high/60 text-on-surface-variant hover:text-primary transition-colors"><span class="material-symbols-outlined text-[20px]">sensors</span></button><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="flex flex-col relative w-full pt-16 pb-24 bg-surface min-h-screen"><div class="flex flex-col w-full px-gutter-sm space-y-space-md pb-12">
+<!-- VOYAGE TELEMETRY HEADER -->
+<div class="relative overflow-hidden rounded-xl bg-surface-container-low p-space-md shadow-md">
+<div class="absolute -right-12 -top-12 w-48 h-48 bg-primary/10 rounded-full blur-3xl pointer-events-none"></div>
+<div class="flex items-center justify-between pb-space-xs">
+<div class="flex items-center gap-space-xs">
+<span class="relative flex h-2 w-2">
+<span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-primary opacity-75"></span>
+<span class="relative inline-flex rounded-full h-2 w-2 bg-primary"></span>
+</span>
+<span class="font-label-caps text-label-caps text-primary tracking-widest">TACTICAL MISSION PROTOCOL // ALPINE-IX</span>
+</div>
+<span class="font-telemetry-sm text-telemetry-sm text-outline">SYS.LATENCY: 14MS</span>
+</div>
+<div class="pt-1">
+<h2 class="font-headline-md text-headline-md text-on-surface tracking-tight">Zermatt &amp; Pennine Alps</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant flex items-center gap-1.5 mt-0.5">
+<span class="material-symbols-outlined text-primary text-[14px]">my_location</span>
+        45.9765° N, 7.7491° E · Altitude: 1,608m · Clear Corridor
+      </p>
+</div>
+<!-- Telemetry Badges Strip -->
+<div class="grid grid-cols-3 gap-space-xs mt-space-sm pt-space-xs">
+<div class="bg-surface-container rounded-lg p-space-xs flex flex-col">
+<span class="font-label-caps text-[9px] text-outline uppercase tracking-wider">Atmosphere</span>
+<span class="font-telemetry-lg text-telemetry-lg text-on-surface">-4°C // Stable</span>
+</div>
+<div class="bg-surface-container rounded-lg p-space-xs flex flex-col">
+<span class="font-label-caps text-[9px] text-outline uppercase tracking-wider">Matterhorn Vis</span>
+<span class="font-telemetry-lg text-telemetry-lg text-secondary">98.2% SMR</span>
+</div>
+<div class="bg-surface-container rounded-lg p-space-xs flex flex-col">
+<span class="font-label-caps text-[9px] text-outline uppercase tracking-wider">Vector Sync</span>
+<span class="font-telemetry-lg text-telemetry-lg text-primary">Air &amp; Rail Lock</span>
+</div>
+</div>
+</div>
+<!-- MATTERHORN HOLOGRAPHIC EYE HERO CARD -->
+<div class="relative rounded-xl overflow-hidden shadow-lg bg-surface-container-low group">
+<div class="h-44 w-full relative">
+<img class="w-full h-full object-cover brightness-[0.72] contrast-125" data-alt="Dramatic aerial cinematic photograph of the snow-clad Matterhorn peak in Zermatt Switzerland piercing azure crystalline skies at dawn. Deep obsidian alpine shadows cast over sharp jagged glacial ridges, hyper-detailed powder snow texture, crisp cold photonic atmosphere, 8k resolution editorial travel photography." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBGcYBtWRaual2gfRnspjMkia5hFl-R6Tmejh5BPf1E6ag626I204iN5AUJ9Hf2Ok1PryTJIq1Xehz7yXQD_yMq1EcSgwsU7xXM3wK2D6vOuaOzwsXjTVRso6a6r3u91_WoiXXL-hGWUcZkVprY_aY09DI7HKf_wJeEnI_lv8fbKzSwrNxqfsqS8eUODbz6I3AW6GBIB7VjmNK1z_Mbx83Tj1s6SsnOFmprB1GsXUd1oo_b4Bmc7ATB"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container-low via-surface-container-low/40 to-transparent"></div>
+<!-- Top Badges Overlay -->
+<div class="absolute top-2.5 left-2.5 flex items-center gap-1.5 bg-surface-container-lowest/80 backdrop-blur-md px-2 py-0.5 rounded-full">
+<span class="material-symbols-outlined text-primary text-[14px]">radar</span>
+<span class="font-label-caps text-label-caps text-on-surface">SYNTHETIC RADAR ACTIVE</span>
+</div>
+<div class="absolute top-2.5 right-2.5 bg-surface-container-lowest/80 backdrop-blur-md px-2 py-0.5 rounded-full">
+<span class="font-telemetry-sm text-telemetry-sm text-secondary">AIR TRAFFIC: NOMINAL</span>
+</div>
+<!-- Overlaid Imagery Details -->
+<div class="absolute bottom-2.5 left-3 right-3 flex items-end justify-between">
+<div>
+<span class="font-label-caps text-[9px] text-primary tracking-widest uppercase">Target Destination Alpha</span>
+<p class="font-headline-sm text-headline-sm text-on-surface leading-tight">Matterhorn Glacial Sector</p>
+</div>
+<div class="flex items-center gap-1 bg-surface-container-high/80 backdrop-blur-md px-2 py-1 rounded-lg">
+<span class="material-symbols-outlined text-primary text-[16px]">snowing</span>
+<span class="font-telemetry-sm text-telemetry-sm text-on-surface">Powder 42cm</span>
+</div>
+</div>
+</div>
+</div>
+<!-- CONTEXTUAL ASK J.A.R.V.I.S. (VOYAGE & LOGISTICS) INTELLIGENCE MODULE -->
+<section class="rounded-xl bg-surface-container-high/70 backdrop-blur-xl p-space-md shadow-xl relative overflow-hidden">
+<div class="absolute -top-16 -left-16 w-36 h-36 bg-primary-container/15 rounded-full blur-2xl pointer-events-none"></div>
+<div class="flex items-center justify-between pb-space-xs">
+<div class="flex items-center gap-2">
+<div class="w-6 h-6 rounded-lg bg-primary-container/20 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[16px]">smart_toy</span>
+</div>
+<div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface text-[15px] leading-tight">J.A.R.V.I.S. Tactical Logistics</h3>
+<p class="font-telemetry-sm text-telemetry-sm text-primary">AUTONOMOUS DISPATCH ENGINE</p>
+</div>
+</div>
+<!-- Resonance Live Acoustic Waveform Badge -->
+<div class="flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-surface-container-lowest/90">
+<span class="flex items-end gap-[2px] h-3">
+<span class="w-[2px] h-1.5 bg-primary rounded-full animate-pulse"></span>
+<span class="w-[2px] h-3 bg-primary rounded-full animate-bounce"></span>
+<span class="w-[2px] h-2 bg-secondary rounded-full animate-pulse"></span>
+<span class="w-[2px] h-3.5 bg-primary rounded-full animate-bounce"></span>
+</span>
+<span class="font-label-caps text-[9px] text-primary tracking-wider">AUDIO RESONANCE</span>
+</div>
+</div>
+<!-- Input Pill + Action Buttons -->
+<div class="mt-space-sm space-y-space-xs">
+<div class="flex items-center gap-space-xs bg-surface-container-lowest/90 rounded-full px-space-sm py-1 shadow-inner">
+<span class="material-symbols-outlined text-primary text-[20px] ml-1">travel_explore</span>
+<input class="w-full bg-transparent text-on-surface font-body-sm text-body-sm placeholder:text-outline/70 focus:outline-none py-1.5 min-w-0" id="jarvisVoyageInput" placeholder="Ask J.A.R.V.I.S. to reroute transfers, adjust private chalet reservations, or inspect weather contingencies..." type="text"/>
+<button aria-label="Submit Voyage Query" class="bg-primary/20 hover:bg-primary/30 text-primary px-3 py-1.5 rounded-full flex items-center gap-1 transition-all active:scale-95 shrink-0" id="jarvisAskBtn">
+<span class="font-label-caps text-label-caps uppercase tracking-wider">Ask</span>
+<span class="material-symbols-outlined text-[16px]">send</span>
+</button>
+<button aria-label="Voice Acoustic Directive" class="bg-surface-container-high hover:bg-surface-container text-secondary w-8 h-8 rounded-full flex items-center justify-center shrink-0 active:scale-90 transition-transform relative" id="jarvisMicBtn">
+<span class="material-symbols-outlined text-[18px]">mic</span>
+<span class="absolute -top-0.5 -right-0.5 flex h-2 w-2">
+<span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-secondary opacity-75"></span>
+<span class="relative inline-flex rounded-full h-2 w-2 bg-secondary"></span>
+</span>
+</button>
+</div>
+<!-- Instant Voice Directive Chips -->
+<div class="flex items-center gap-space-xs overflow-x-auto no-scrollbar py-1">
+<button class="voice-chip shrink-0 px-2.5 py-1 rounded-full bg-surface-container text-on-surface-variant hover:text-primary hover:bg-surface-container-highest transition-colors flex items-center gap-1 text-left" data-query="Reroute heli if flurries increase">
+<span class="material-symbols-outlined text-primary text-[14px]">flight_takeoff</span>
+<span class="font-telemetry-sm text-telemetry-sm">“Reroute heli if flurries increase”</span>
+</button>
+<button class="voice-chip shrink-0 px-2.5 py-1 rounded-full bg-surface-container text-on-surface-variant hover:text-secondary hover:bg-surface-container-highest transition-colors flex items-center gap-1 text-left" data-query="Advance dinner to 20:00">
+<span class="material-symbols-outlined text-secondary text-[14px]">schedule</span>
+<span class="font-telemetry-sm text-telemetry-sm">“Advance dinner to 20:00”</span>
+</button>
+<button class="voice-chip shrink-0 px-2.5 py-1 rounded-full bg-surface-container text-on-surface-variant hover:text-primary hover:bg-surface-container-highest transition-colors flex items-center gap-1 text-left" data-query="Sync ski gear manifest">
+<span class="material-symbols-outlined text-primary text-[14px]">downhill_skiing</span>
+<span class="font-telemetry-sm text-telemetry-sm">“Sync ski gear manifest”</span>
+</button>
+</div>
+<!-- Dynamic Response Blade (Hidden by default, triggered on interactive ask) -->
+<div class="hidden mt-2 p-space-sm rounded-lg bg-surface-container-lowest/95 transition-all" id="jarvisLogisticsBlade">
+<div class="flex items-center justify-between pb-1">
+<span class="font-label-caps text-label-caps text-primary flex items-center gap-1">
+<span class="material-symbols-outlined text-[13px]">check_circle</span>
+            J.A.R.V.I.S. ADAPTIVE SOLUTION GENERATED
+          </span>
+<span class="material-symbols-outlined text-outline hover:text-on-surface text-[16px] cursor-pointer" id="closeLogisticsBlade">close</span>
+</div>
+<p class="font-headline-md text-headline-md text-[16px] text-on-surface leading-snug" id="jarvisResponseText">
+          “Air-Zermatt flight vector adjusted to 11:45. Ground Tesla Model X convoy locked as 20m blizzard failsafe.”
+        </p>
+<div class="flex items-center gap-space-sm pt-2 mt-1">
+<span class="font-telemetry-sm text-telemetry-sm text-secondary flex items-center gap-1">
+<span class="material-symbols-outlined text-[13px]">verified</span> CONFIDENCE: 99.4%
+          </span>
+<span class="font-telemetry-sm text-telemetry-sm text-outline">AUTO-COMMITTED TO MATRIX</span>
+</div>
+</div>
+</div>
+</section>
+<!-- CHRONOLOGICAL EXECUTION MATRIX -->
+<div class="flex flex-col space-y-space-sm pt-space-xs">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[18px]">calendar_month</span>
+<h3 class="font-headline-md text-headline-md text-[20px] text-on-surface">Execution Itinerary Matrix</h3>
+</div>
+<span class="font-label-caps text-label-caps text-outline bg-surface-container px-2 py-0.5 rounded-full">DAY 01 OF 04</span>
+</div>
+<!-- Timeline Item 01: Private Helicopter Transfer -->
+<div class="relative bg-surface-container-low rounded-xl p-space-md shadow-sm overflow-hidden flex flex-col space-y-space-xs">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="w-7 h-7 rounded-lg bg-primary/10 text-primary flex items-center justify-center">
+<span class="material-symbols-outlined text-[18px]">helicopter</span>
+</span>
+<div>
+<span class="font-label-caps text-[9px] text-primary tracking-widest uppercase">VECTOR 01 // AIR TRANSFER</span>
+<h4 class="font-headline-sm text-headline-sm text-on-surface text-[17px]">Air Zermatt Heliport Ascent</h4>
+</div>
+</div>
+<span class="font-telemetry-lg text-telemetry-lg text-primary">10:30 CET</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant">
+        Private EC130 charter departing Geneva Cointrin (GVA) to Zermatt Heliport. Trans-alpine aerial route via Mont Blanc &amp; Dent Blanche corridor.
+      </p>
+<div class="grid grid-cols-2 gap-space-xs pt-space-xs">
+<div class="bg-surface-container rounded-lg p-2 flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary text-[16px]">wind_power</span>
+<div class="min-w-0">
+<div class="font-label-caps text-[8px] text-outline uppercase">Wind Vector</div>
+<div class="font-telemetry-sm text-telemetry-sm text-on-surface truncate">11 kts NNW · Laminar</div>
+</div>
+</div>
+<div class="bg-surface-container rounded-lg p-2 flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[16px]">confirmation_number</span>
+<div class="min-w-0">
+<div class="font-label-caps text-[8px] text-outline uppercase">Callsign</div>
+<div class="font-telemetry-sm text-telemetry-sm text-on-surface truncate">HB-ZWS (VIP)</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Timeline Item 02: The Omnia Check-In -->
+<div class="relative bg-surface-container-low rounded-xl p-space-md shadow-sm overflow-hidden flex flex-col space-y-space-xs">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="w-7 h-7 rounded-lg bg-secondary/15 text-secondary flex items-center justify-center">
+<span class="material-symbols-outlined text-[18px]">apartment</span>
+</span>
+<div>
+<span class="font-label-caps text-[9px] text-secondary tracking-widest uppercase">VECTOR 02 // SANCTUARY</span>
+<h4 class="font-headline-sm text-headline-sm text-on-surface text-[17px]">The Omnia Private Chalet</h4>
+</div>
+</div>
+<span class="font-telemetry-lg text-telemetry-lg text-secondary">13:15 CET</span>
+</div>
+<div class="h-28 w-full rounded-lg overflow-hidden relative my-1">
+<img class="w-full h-full object-cover brightness-90" data-alt="Architectural modern alpine luxury chalet suite inside The Omnia in Zermatt, featuring deep obsidian granite stones, minimalist raw cedar beams, floor-to-ceiling glass overlooking the snow-covered Swiss Alps, warm recessed ambient photonic illumination, understated refined elegance." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAGo7jqT5Gpbmmhu3Xgiibh6imgxWCLvl9YnsE-a3vPTpcrZkfpKJkaN6meuYFqlTpuTpcl7lh6no_RmhFDblBUFRHciyx4TOFPX7tbmO0bEMa8g7TFlsK_NJVj8nTKNAd4a1IR0Ct8kniz7Psb0Q-oU5_Rm9ZfxE9Md77gCAkRaswkG9RKsWH8fdtY8-5AfGFl0YqHJOTi0BsrBf9xs34xONN2Ff0r4pH11F5wgWCoZawJxLAPLQcY"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container-lowest/80 via-transparent to-transparent"></div>
+<div class="absolute bottom-2 left-2 right-2 flex justify-between items-end">
+<span class="font-telemetry-sm text-telemetry-sm text-on-surface font-semibold">Matterhorn Suite Alpha // 120m²</span>
+<span class="bg-secondary text-on-secondary font-label-caps text-[9px] px-2 py-0.5 rounded-full uppercase">Keyless RFID Synced</span>
+</div>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant">
+        Subterranean tunnel elevator access into cliffside rock face. Luggage manifests and custom carbon-fiber ski equipment pre-staged in private thermal locker.
+      </p>
+</div>
+<!-- Timeline Item 03: Chez Vrony Gastronomy -->
+<div class="relative bg-surface-container-low rounded-xl p-space-md shadow-sm overflow-hidden flex flex-col space-y-space-xs">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="w-7 h-7 rounded-lg bg-tertiary-container/20 text-tertiary-fixed flex items-center justify-center">
+<span class="material-symbols-outlined text-[18px]">restaurant</span>
+</span>
+<div>
+<span class="font-label-caps text-[9px] text-tertiary-fixed tracking-widest uppercase">VECTOR 03 // ALPINE GASTRONOMY</span>
+<h4 class="font-headline-sm text-headline-sm text-on-surface text-[17px]">Chez Vrony Findeln Mountain Repast</h4>
+</div>
+</div>
+<span class="font-telemetry-lg text-telemetry-lg text-tertiary-fixed">19:30 CET</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant">
+        Private terrace table facing Matterhorn south face. Reserved bespoke tasting menu curated with cured dry beef, Valais mountain cheeses, and 2018 Domaine de Beudon pairing.
+      </p>
+<div class="flex items-center justify-between bg-surface-container rounded-lg p-2.5">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[18px]">snowmobile</span>
+<span class="font-body-sm text-body-sm text-on-surface">Private Pistenbully Night Transfer</span>
+</div>
+<span class="font-label-caps text-label-caps text-secondary uppercase tracking-wider">Confirmed</span>
+</div>
+</div>
+</div>
+<!-- SATELLITE RADAR & EMERGENCY FAILSAFE CARD -->
+<div class="rounded-xl bg-surface-container-low p-space-md shadow-sm flex flex-col space-y-space-sm">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-outline text-[18px]">share_location</span>
+<span class="font-headline-sm text-headline-sm text-[16px] text-on-surface">Topographical Grid &amp; Beacons</span>
+</div>
+<span class="font-label-caps text-[9px] text-primary tracking-widest">COSPAS-SARSAT READY</span>
+</div>
+<div class="w-full h-32 rounded-lg bg-cover bg-center relative overflow-hidden flex items-end p-2.5 shadow-inner" data-location="Zermatt, Switzerland" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCt6JXnc5_KBUx7bFXYjr94juGEVHMR7E2S_lHhyDJwSBmickWtAWpmz33VccH9UaK3QfoMQ6MyF-9T0HIb-vDi-qY2rafo-nHiKiT2uZ7PFwOCbNZwOf_BniwyXR3iOjj-jx61wvU3LGRBPxie5iyFZVrKZyyryyBjhCRpPrXqZWEsgS3JWA78HvSeJAjMHwdOgXSlm6yk78w0PWEu10ybKx3lT0x8eWschVW_qU27fZcgykXOpoKm')">
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container-lowest/90 via-surface-container-lowest/30 to-transparent pointer-events-none"></div>
+<div class="relative z-10 flex items-center justify-between w-full">
+<div class="flex items-center gap-1.5">
+<span class="w-2 h-2 rounded-full bg-primary animate-ping"></span>
+<span class="font-telemetry-sm text-telemetry-sm text-on-surface">GPS: 45.9765 N, 7.7491 E</span>
+</div>
+<span class="bg-surface-container-high/90 text-on-surface font-label-caps text-[9px] px-2 py-0.5 rounded backdrop-blur-md">MAP OVERLAY 1:25,000</span>
+</div>
+</div>
+<div class="flex items-center justify-between pt-1">
+<div class="flex items-center gap-1.5 text-outline">
+<span class="material-symbols-outlined text-[15px]">medical_services</span>
+<span class="font-body-sm text-body-sm">Air-Rescue Rega 1414 Direct Beacon</span>
+</div>
+<span class="font-telemetry-sm text-telemetry-sm text-primary">ARMED</span>
+</div>
+</div>
+</div>
+<script>
+  (function initJarvisVoyage() {
+    const input = document.getElementById('jarvisVoyageInput');
+    const askBtn = document.getElementById('jarvisAskBtn');
+    const micBtn = document.getElementById('jarvisMicBtn');
+    const blade = document.getElementById('jarvisLogisticsBlade');
+    const responseText = document.getElementById('jarvisResponseText');
+    const closeBlade = document.getElementById('closeLogisticsBlade');
+    const chips = document.querySelectorAll('.voice-chip');
+
+    const solutions = {
+      'reroute heli if flurries increase': '“Helicopter trajectory diverted to Täsch private terminal. Heated Mercedes Maybach snow-crawler deployed for direct arrival to The Omnia.”',
+      'advance dinner to 20:00': '“Chez Vrony head sommelier alerted. Private fireside panoramic table advanced to 20:00 CET with snowcat pickup updated to 19:40.”',
+      'sync ski gear manifest': '“Stöckli Laser WRT Pro skis and avalanche beacon safety telemetry synced with The Omnia equipment vault. Condition: Waxed & Pre-warmed.”',
+      'default': '“Logistics routing recalibrated with Zurich operations. Weather and ground dispatch parameters updated across the mission matrix.”'
+    };
+
+    function executeQuery(query) {
+      if (!query.trim()) return;
+      const clean = query.trim().toLowerCase();
+      let matched = solutions['default'];
+      for (const [key, val] of Object.entries(solutions)) {
+        if (clean.includes(key.toLowerCase()) || key.toLowerCase().includes(clean)) {
+          matched = val;
+          break;
+        }
+      }
+      
+      // Animate entry
+      blade.classList.remove('hidden');
+      responseText.textContent = matched;
+      blade.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+    }
+
+    if (askBtn && input) {
+      askBtn.addEventListener('click', () => {
+        if (input.value) executeQuery(input.value);
+      });
+      input.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter' && input.value) executeQuery(input.value);
+      });
+    }
+
+    if (micBtn && input) {
+      micBtn.addEventListener('click', () => {
+        // Micro feedback cue
+        micBtn.classList.add('scale-110');
+        setTimeout(() => micBtn.classList.remove('scale-110'), 250);
+        input.value = "Reroute heli if flurries increase";
+        executeQuery(input.value);
+      });
+    }
+
+    chips.forEach(chip => {
+      chip.addEventListener('click', () => {
+        const query = chip.getAttribute('data-query');
+        if (input) input.value = query;
+        executeQuery(query);
+      });
+    });
+
+    if (closeBlade) {
+      closeBlade.addEventListener('click', () => {
+        blade.classList.add('hidden');
+      });
+    }
+  })();
+</script></main><nav class="fixed bottom-0 inset-x-0 z-50 pb-safe bg-surface/85 backdrop-blur-xl shadow-[0_-2px_12px_rgba(0,0,0,0.3)]" data-active-classes="text-primary font-semibold"><div class="flex justify-around items-center h-16 px-1"><a class="flex flex-col items-center justify-center gap-1 min-w-[48px] min-h-[44px] text-on-surface-variant transition-colors hover:text-on-surface" data-path="command" href="#"><span class="material-symbols-outlined text-[22px]">terminal</span><span class="font-label-caps text-[9px] uppercase tracking-wider">Command</span></a><a class="flex flex-col items-center justify-center gap-1 min-w-[48px] min-h-[44px] text-on-surface-variant transition-colors hover:text-on-surface" data-path="research" href="#"><span class="material-symbols-outlined text-[22px]">manage_search</span><span class="font-label-caps text-[9px] uppercase tracking-wider">Research</span></a><a class="flex flex-col items-center justify-center gap-1 min-w-[48px] min-h-[44px] text-on-surface-variant transition-colors hover:text-on-surface" data-path="code" href="#"><span class="material-symbols-outlined text-[22px]">code</span><span class="font-label-caps text-[9px] uppercase tracking-wider">Code</span></a><a class="flex flex-col items-center justify-center gap-1 min-w-[48px] min-h-[44px] text-on-surface-variant transition-colors hover:text-on-surface" data-path="atmosphere" href="#"><span class="material-symbols-outlined text-[22px]">airwave</span><span class="font-label-caps text-[9px] uppercase tracking-wider">Atmosphere</span></a><a class="flex flex-col items-center justify-center gap-1 min-w-[48px] min-h-[44px] text-on-surface-variant transition-colors hover:text-on-surface" data-path="voyage" href="#"><span class="material-symbols-outlined text-[22px]">explore</span><span class="font-label-caps text-[9px] uppercase tracking-wider">Voyage</span></a></div></nav></body></html>

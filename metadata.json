@@ -1,0 +1,6 @@
+{
+  "name": "J.A.R.V.I.S. Command",
+  "description": "Executive tactical command, neural synthesis, real-time code optimization, atmospheric telemetry, and mission orchestration powered by J.A.R.V.I.S.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

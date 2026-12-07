@@ -1,0 +1,215 @@
+---
+name: Obsidian Telemetry
+colors:
+  surface: '#121318'
+  surface-dim: '#121318'
+  surface-bright: '#38393f'
+  surface-container-lowest: '#0d0e13'
+  surface-container-low: '#1a1b21'
+  surface-container: '#1e1f25'
+  surface-container-high: '#292a2f'
+  surface-container-highest: '#34343a'
+  on-surface: '#e3e1e9'
+  on-surface-variant: '#bdc8d1'
+  inverse-surface: '#e3e1e9'
+  inverse-on-surface: '#2f3036'
+  outline: '#87929a'
+  outline-variant: '#3e484f'
+  surface-tint: '#7bd0ff'
+  primary: '#8ed5ff'
+  on-primary: '#00354a'
+  primary-container: '#38bdf8'
+  on-primary-container: '#004965'
+  inverse-primary: '#00668a'
+  secondary: '#ffb95f'
+  on-secondary: '#472a00'
+  secondary-container: '#ee9800'
+  on-secondary-container: '#5b3800'
+  tertiary: '#c5c9ff'
+  on-tertiary: '#131e8c'
+  tertiary-container: '#a3abff'
+  on-tertiary-container: '#2c37a0'
+  error: '#ffb4ab'
+  on-error: '#690005'
+  error-container: '#93000a'
+  on-error-container: '#ffdad6'
+  primary-fixed: '#c4e7ff'
+  primary-fixed-dim: '#7bd0ff'
+  on-primary-fixed: '#001e2c'
+  on-primary-fixed-variant: '#004c69'
+  secondary-fixed: '#ffddb8'
+  secondary-fixed-dim: '#ffb95f'
+  on-secondary-fixed: '#2a1700'
+  on-secondary-fixed-variant: '#653e00'
+  tertiary-fixed: '#e0e0ff'
+  tertiary-fixed-dim: '#bdc2ff'
+  on-tertiary-fixed: '#000767'
+  on-tertiary-fixed-variant: '#2f3aa3'
+  background: '#121318'
+  on-background: '#e3e1e9'
+  surface-variant: '#34343a'
+typography:
+  display-hero:
+    fontFamily: Bebas Neue
+    fontSize: 56px
+    fontWeight: '300'
+    lineHeight: 64px
+    letterSpacing: -0.03em
+  display-hero-mobile:
+    fontFamily: Bebas Neue
+    fontSize: 36px
+    fontWeight: '300'
+    lineHeight: 44px
+    letterSpacing: -0.02em
+  headline-lg:
+    fontFamily: Bebas Neue
+    fontSize: 40px
+    fontWeight: '400'
+    lineHeight: 48px
+    letterSpacing: -0.02em
+  headline-lg-mobile:
+    fontFamily: Bebas Neue
+    fontSize: 28px
+    fontWeight: '400'
+    lineHeight: 36px
+    letterSpacing: -0.01em
+  headline-md:
+    fontFamily: Bebas Neue
+    fontSize: 28px
+    fontWeight: '400'
+    lineHeight: 36px
+    letterSpacing: -0.01em
+  headline-sm:
+    fontFamily: Bebas Neue
+    fontSize: 20px
+    fontWeight: '600'
+    lineHeight: 28px
+    letterSpacing: -0.01em
+  body-lg:
+    fontFamily: Bebas Neue
+    fontSize: 16px
+    fontWeight: '400'
+    lineHeight: 26px
+    letterSpacing: 0em
+  body-md:
+    fontFamily: Bebas Neue
+    fontSize: 14px
+    fontWeight: '400'
+    lineHeight: 22px
+    letterSpacing: 0em
+  body-sm:
+    fontFamily: Bebas Neue
+    fontSize: 12px
+    fontWeight: '400'
+    lineHeight: 18px
+    letterSpacing: 0.01em
+  telemetry-lg:
+    fontFamily: Bebas Neue
+    fontSize: 14px
+    fontWeight: '500'
+    lineHeight: 20px
+    letterSpacing: 0.04em
+  telemetry-sm:
+    fontFamily: Bebas Neue
+    fontSize: 11px
+    fontWeight: '400'
+    lineHeight: 16px
+    letterSpacing: 0.06em
+  label-caps:
+    fontFamily: Bebas Neue
+    fontSize: 10px
+    fontWeight: '600'
+    lineHeight: 14px
+    letterSpacing: 0.12em
+rounded:
+  sm: 0.125rem
+  DEFAULT: 0.25rem
+  md: 0.375rem
+  lg: 0.5rem
+  xl: 0.75rem
+  full: 9999px
+spacing:
+  gutter: 1.5rem
+  gutter-sm: 1rem
+  margin: 3rem
+  margin-sm: 1.25rem
+  space-xs: 0.25rem
+  space-sm: 0.5rem
+  space-md: 1rem
+  space-lg: 1.5rem
+  space-xl: 2.5rem
+---
+
+## Brand & Style
+
+This design system expresses high-order intelligence, executive authority, and cinematic sophistication. It is tailored for high-agency operators, researchers, and autonomous orchestration requiring zero friction and immense clarity.
+
+The aesthetic fuses **Editorial Minimalism** with **Hyper-Refined Speculative Futurism**:
+- **Tone:** Omniscient, restrained, decisive, and surgically precise.
+- **Visual Tenets:** Deep, infinite obsidian foundations; gossamer-thin structural lines; luminous photonic accents; and tactile frosted-glass panes that feel forged from synthetic sapphire.
+- **Emotional Response:** Effortless control, intellectual calm, bespoke luxury, and complete operational trust.
+
+## Colors
+
+The palette simulates optical emission against light-absorbing obsidian substrates.
+
+- **Primary (`#38BDF8` - Photonic Cyan):** Primary system focus, live neural streams, active computation paths, and voice amplitude states.
+- **Secondary (`#F59E0B` - Kinetic Amber):** Priority alerts, thermodynamic synthesis, active itinerary vectors, and safety overrides.
+- **Tertiary (`#818CF8` - Quantum Iris):** Multimodal inference branches, synthetic neural latents, and speculative data visualization.
+- **Neutral Foundation (`#090A0F` - Deep Obsidian):** Deep spatial vacuum serving as the root canvas.
+- **Elevated Canvas (`#12141C` - Stellar Slate):** Subordinate surfaces, glass backplanes, and containment pods.
+- **Borders & Micro-grid (`rgba(56, 189, 248, 0.12)` / `rgba(255, 255, 255, 0.08)`): Crisp, semi-luminescent ghost lines anchoring spatial architecture without visual mass.
+
+## Typography
+
+The typographic strategy utilizes the striking, industrial, and condensed forms of **Bebas Neue** across all levels, from headlines and body copy down to metadata labels and telemetry reads:
+
+- **Display & Headlines (`Bebas Neue`):** Applied to narrative executive summaries, generated itineraries, philosophical inferences, and display statements, delivering a powerful and commanding architectural presence.
+- **Structural Body (`Bebas Neue`):** Delivers uncompromised legibility and a distinct high-impact geometric aesthetic for analytical dashboards, system dialogs, and conversational outputs.
+- **Telemetry Monospace / Labels (`Bebas Neue`):** Dedicated to coordinates, model token counters, sensory feeds, timestamps, and confidence scores, unified cleanly under the primary typeface family.
+
+## Layout & Spacing
+
+The spatial discipline adheres to a 12-column dynamic modular matrix configured to provide deliberate negative space:
+
+- **Desktop (1440px+):** 12 columns with 1.5rem (`24px`) gutters and 3rem (`48px`) exterior margins. Layouts preserve generous vacuum areas (30–40% dead space) to prioritize telemetry clarity.
+- **Tablet (768px – 1439px):** 8 columns with 1.25rem (`20px`) gutters and 2rem (`32px`) margins. Multimodal side panels collapse into contextual slide-over blades.
+- **Mobile (<768px):** 4 columns with 1rem (`16px`) gutters and 1.25rem (`20px`) margins. Cards dock into unified, swipeable holographic sheets with dynamic bottom anchors for voice prompts.
+
+## Elevation & Depth
+
+Spatial depth is achieved through optical density, refraction, and edge luminosity rather than drop shadows:
+
+1. **Surface 0 (Void):** Pure `#090A0F` background with an optional 1px grid pattern rendered at 3% white opacity.
+2. **Surface 1 (Base Panels):** `#12141C` rendered at 60% opacity with `backdrop-filter: blur(20px)` and a 1px border of `rgba(255, 255, 255, 0.07)`.
+3. **Surface 2 (Interactive Floating Glass):** Background `rgba(18, 20, 28, 0.75)` with `backdrop-filter: blur(32px) saturate(180%)`. Outlined with a top-lit gradient border (`rgba(56, 189, 248, 0.35)` blending to `rgba(255, 255, 255, 0.05)`).
+4. **Surface 3 (Overlays & Active Telemetry):** Backing `rgba(24, 28, 40, 0.90)` coupled with an ambient photon glow: `0 0 40px -10px rgba(56, 189, 248, 0.15)`.
+
+## Shapes
+
+The geometry communicates computational precision balanced with organic tactility:
+- **Panels, Windows, and Large Cards:** Set to Level 1 (`0.25rem` / `4px` to `0.5rem` / `8px`), maintaining architectural discipline and instrument-grade sharpness.
+- **Interactive Controls & Status Indicators:** Use strict pill geometries (`rounded-full` / `9999px`) to denote interactive liquidity, tactile voice nodes, and biological data points.
+- **Dividers:** 1px hairline rules with gradient fade-outs at the boundaries (`linear-gradient(90deg, transparent, rgba(56,189,248,0.2), transparent)`).
+
+## Components
+
+### Buttons
+- **Photonic Primary:** Frosted pill shape with background `rgba(56, 189, 248, 0.15)`, text `#38BDF8`, 1px border in `rgba(56, 189, 248, 0.40)`. Hover shifts background to `rgba(56, 189, 248, 0.25)` and adds a `0 0 20px rgba(56, 189, 248, 0.3)` outer glow.
+- **Ghost Obsidian:** Pure transparency with 1px border in `rgba(255, 255, 255, 0.12)`, text `#F8FAFC`. On hover, border shifts to kinetic amber or cyan with an inner telemetry ping animation.
+
+### Pill Chips & Telemetry Tags
+- Fully radiused pills displaying micro-telemetry (e.g., `LATENCY: 12ms`, `ORBITAL VECT: OK`).
+- Composed of uppercase `label-caps` in Bebas Neue, accompanied by an animated 4px luminous pulsing beacon on the leading edge.
+
+### Multimodal Research Cards
+- Engineered with Surface 1 glass foundations. Structured with a top telemetry header (model id, timestamp, confidence metrics in `telemetry-sm`), followed by synthesis conclusions in Bebas Neue (`headline-sm` or `body-lg`).
+- Data visualizations feature razor-thin 1px SVG plots rendered in cyan and amber with zero background chart clutter.
+
+### Inputs & Query Bars
+- Floating minimalist search pills with `backdrop-filter: blur(24px)`.
+- Input cursor renders as a luminous vertical cyan pulse. Leading icon features voice waveform telemetry; trailing controls include contextual token consumption monitors.
+
+### Voice & Haptic Interaction Cues
+- Dynamic floating pill module anchoring the screen base.
+- Features a real-time reactive canvas rendering a multi-frequency Lissajous wave in `#38BDF8` that expands and shifts into `#F59E0B` during intent interpretation and command execution.

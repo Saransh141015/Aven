@@ -1,0 +1,122 @@
+{
+  "entities": {
+    "UserWorkspace": {
+      "title": "UserWorkspace",
+      "description": "Tracks the authenticated user's active selected profile account and workspace metadata.",
+      "type": "object",
+      "properties": {
+        "ownerId": {
+          "type": "string",
+          "description": "Firebase Auth UID of the user who owns this workspace.",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "activeAccountId": {
+          "type": "string",
+          "description": "Document ID of the currently active registered account.",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "email": {
+          "type": "string",
+          "format": "email",
+          "description": "Verified email address of the authenticated user.",
+          "maxLength": 254
+        },
+        "displayName": {
+          "type": "string",
+          "description": "Display name from the user's authentication provider.",
+          "maxLength": 120
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp when the workspace was created."
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp when the workspace was last updated."
+        }
+      },
+      "required": ["ownerId", "activeAccountId", "createdAt", "updatedAt"]
+    },
+    "RegisteredAccount": {
+      "title": "RegisteredAccount",
+      "description": "A user-registered profile account saved under their personal workspace.",
+      "type": "object",
+      "properties": {
+        "ownerId": {
+          "type": "string",
+          "description": "Firebase Auth UID of the user who owns this registered account.",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "name": {
+          "type": "string",
+          "description": "Full name for the registered account.",
+          "minLength": 1,
+          "maxLength": 80
+        },
+        "callsign": {
+          "type": "string",
+          "description": "Short tag or callsign for the account.",
+          "minLength": 1,
+          "maxLength": 32
+        },
+        "baseLocation": {
+          "type": "string",
+          "description": "Home city or primary location.",
+          "minLength": 1,
+          "maxLength": 120
+        },
+        "clearanceLevel": {
+          "type": "string",
+          "description": "Profile role for the account.",
+          "minLength": 1,
+          "maxLength": 40
+        },
+        "avatarColor": {
+          "type": "string",
+          "description": "Hex color for the profile avatar badge.",
+          "minLength": 7,
+          "maxLength": 7,
+          "pattern": "^#[0-9a-fA-F]{6}$"
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp when the account was registered."
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp when the account was last updated."
+        }
+      },
+      "required": [
+        "ownerId",
+        "name",
+        "callsign",
+        "baseLocation",
+        "clearanceLevel",
+        "avatarColor",
+        "createdAt",
+        "updatedAt"
+      ]
+    }
+  },
+  "firestore": {
+    "/users/{userId}": {
+      "schema": { "$ref": "#/entities/UserWorkspace" },
+      "description": "Owner-private workspace document storing the active account selection and owner metadata."
+    },
+    "/users/{userId}/accounts/{accountId}": {
+      "schema": { "$ref": "#/entities/RegisteredAccount" },
+      "description": "Subcollection of all accounts registered by the user."
+    }
+  }
+}
